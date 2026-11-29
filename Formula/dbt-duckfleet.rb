@@ -1,28 +1,28 @@
 class DbtDuckfleet < Formula
   desc "dbt-core v2 with DuckFleet as a built-in adapter"
   homepage "https://github.com/athvin/dbt"
-  version "0.1.13"
+  version "0.1.14"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/athvin/dbt/releases/download/duckfleet-v0.1.13/dbt-darwin-aarch64.tar.gz"
-      sha256 "f558225aa2d64762288cf689c5053986d831a8880bc6e208f776cc4175de6bfb"
+      url "https://github.com/athvin/dbt/releases/download/duckfleet-v0.1.14/dbt-darwin-aarch64.tar.gz"
+      sha256 "e940cc757e874b13b3284107c386bbae0db7f3249edffe2b0d6f2d2c5e458ba8"
     end
     on_intel do
-      url "https://github.com/athvin/dbt/releases/download/duckfleet-v0.1.13/dbt-darwin-x86_64.tar.gz"
-      sha256 "b6414c52379731311d5a18cb5a90e687f3b9940ce34b6496358e1f91de3c8c4a"
+      url "https://github.com/athvin/dbt/releases/download/duckfleet-v0.1.14/dbt-darwin-x86_64.tar.gz"
+      sha256 "b602abdd95108650c84273e1c5e2142213a13ed56c79bb75c5be6e64130e7e56"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/athvin/dbt/releases/download/duckfleet-v0.1.13/dbt-linux-aarch64.tar.gz"
-      sha256 "df192704939cece3d13b746cc9231be0bb1b64eab7531a7537d16aecea0c86f8"
+      url "https://github.com/athvin/dbt/releases/download/duckfleet-v0.1.14/dbt-linux-aarch64.tar.gz"
+      sha256 "e8463abd631077cd8cf040de9b340ba014be4a3f6bd806d5aa108f637744f989"
     end
     on_intel do
-      url "https://github.com/athvin/dbt/releases/download/duckfleet-v0.1.13/dbt-linux-x86_64.tar.gz"
-      sha256 "6a3af06be2d2c0c059df97119c5aff284d06db1695b14c90776b1b4e843e88b9"
+      url "https://github.com/athvin/dbt/releases/download/duckfleet-v0.1.14/dbt-linux-x86_64.tar.gz"
+      sha256 "514c9f713197e25bb797c2aa8fd84eb1ddd1d0d8605761a9f298a27ce86596bd"
     end
   end
 
